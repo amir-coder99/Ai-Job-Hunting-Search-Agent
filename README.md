@@ -198,7 +198,7 @@ recommended for production benchmarking.
 ## 📁 Project Structure
 
 ```text
-ai-job-hunting-search-agent/
+Ai-Job-Hunting-Search-Agent/
 ├── agent.py
 ├── tools.py
 ├── app/
